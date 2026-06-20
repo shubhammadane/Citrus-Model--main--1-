@@ -1,0 +1,65 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Model checkpoints and generated weights
+checkpoints/
+*.h5
+*.hdf5
+*.ckpt
+*.weights.h5
+
+# Experiment outputs and generated result artifacts
+results/
+output.txt
+results.txt
+test_result.txt
+test_output.log
+
+# Large local datasets (do not push)
+Black spot-*/
+canker-*/
+greening-*/
+healthy-*/
+leafblast-*/
+Melanose-*/
+
+# Optional direct folder names if extracted differently
+Black spot/
+blackspot/
+black stop/
+canker/
+greening/
+healthy/
+leafblast/
+melanose/
+Melanose/
